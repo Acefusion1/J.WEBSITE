@@ -12,7 +12,8 @@ To preview, open the folder in VS Code and use the Live Server extension.
 | `service-times.html` | Service times |
 | `lifecycle.html`, `bar-mitzvah.html`, `bat-mitzvah.html` | Life cycle (dropdown) |
 | `kevra.html` | Kevra |
-| `akiva.html` | Akiva |
+| `akiva.html` | Akiva College |
+| `beth-din.html` | Beth Din (Beth Din of Johannesburg) |
 | `newsletter.html` | Newsletter archive |
 | `accommodation.html` | Accommodation: Apartment on Campus |
 | `gallery.html` | Gallery |

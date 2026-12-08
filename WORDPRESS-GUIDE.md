@@ -44,7 +44,7 @@ The only code is two small snippets you paste in **once** (in `wordpress/`). Aft
 
 ---
 
-## 3. New pages (Service times, Kevra, Akiva, Newsletter)
+## 3. New pages (Service times, Kevra, Akiva, Beth Din, Newsletter)
 
 For each one: **Pages > Add New**, give it a title (the title sets the address), build it with Avada Builder, then **Publish**.
 
@@ -53,6 +53,7 @@ For each one: **Pages > Add New**, give it a title (the title sets the address),
 | Service times | `/service-times/` |
 | Kevra | `/kevra/` |
 | Akiva | `/akiva/` |
+| Beth Din | `/beth-din/` |
 | Newsletter | `/newsletter/` |
 
 - **Layouts:** copy the sections from `kevra.html`, `akiva.html` and `service-times.html` using Avada containers. Use Title, Text, Image and Button elements, and a **Table** element for the times.
