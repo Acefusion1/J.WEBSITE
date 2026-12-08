@@ -803,3 +803,12 @@ a.is-new::after, h1.is-new::after, h2.is-new::after, h3.is-new::after, h4.is-new
   .hero-inner { grid-template-columns: minmax(320px, 420px) 1fr; grid-template-areas: "brand brand" "card ."; }
   .hero .shabbat-card { justify-self: start; }
 }
+
+/* Akiva College: four subjects in a row */
+.feature-list-4 { grid-template-columns: repeat(4, 1fr); }
+.feature p { color: var(--muted); }
+@media (max-width: 900px) { .feature-list-4 { grid-template-columns: 1fr 1fr; } }
+@media (max-width: 560px) { .feature-list-4 { grid-template-columns: 1fr; } }
+.split .intro { margin-bottom: 1rem; }
+.split p { max-width: 60ch; }
+.split .life-actions { margin-top: 1.5rem; }
