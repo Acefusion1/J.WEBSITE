@@ -797,3 +797,9 @@ a.is-new::after, h1.is-new::after, h2.is-new::after, h3.is-new::after, h4.is-new
   .hero-brand { grid-template-columns: 1fr; row-gap: 1rem; }
   .hero-logo { grid-row: auto; }
 }
+
+/* Shabbat box on the left under the name */
+@media (min-width: 901px) {
+  .hero-inner { grid-template-columns: minmax(320px, 420px) 1fr; grid-template-areas: "brand brand" "card ."; }
+  .hero .shabbat-card { justify-self: start; }
+}
