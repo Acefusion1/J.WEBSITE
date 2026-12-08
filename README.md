@@ -35,3 +35,8 @@ The new menu links use `new-until-2027-01-08`.
 
 ## Filling in the gaps
 Search all files (Ctrl+Shift+F) for `info-needed`. Each gold box says what goes there.
+
+## Logo files (in `images/`)
+- `ujc-logo-white.png`: white logo, see-through background, for dark backgrounds and photos (used on the home page)
+- `ujc-logo.png`: original navy logo, see-through background, for light backgrounds
+- `ujc-logo-white-bg.png`: original logo on white
