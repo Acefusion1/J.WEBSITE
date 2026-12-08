@@ -771,3 +771,29 @@ a.is-new::after, h1.is-new::after, h2.is-new::after, h3.is-new::after, h4.is-new
     font-size: 0.55rem; padding: 0.08rem 0.36rem;
   }
 }
+
+/* ===== Home hero v2: logo + name across the top, Shabbat box on the right ===== */
+.hero { align-items: stretch; padding: 3rem 0 6rem; }
+.hero-inner {
+  grid-template-columns: 1fr minmax(320px, 420px);
+  grid-template-areas: "brand brand" ". card";
+  grid-template-rows: auto 1fr;
+  gap: 2.5rem 3rem;
+}
+.hero-brand {
+  grid-area: brand;
+  display: grid; grid-template-columns: auto 1fr; column-gap: 1.5rem; align-items: center;
+}
+.hero-logo { grid-row: 1 / span 2; margin: 0; }
+.hero h1.hero-name { max-width: none; margin: 0; align-self: end; }
+.hero-tagline { align-self: start; margin-top: 0.35rem; }
+.hero .shabbat-card { grid-area: card; justify-self: end; align-self: center; width: 100%; }
+
+@media (max-width: 900px) {
+  .hero-inner { grid-template-columns: 1fr; grid-template-areas: "brand" "card"; grid-template-rows: auto auto; }
+  .hero .shabbat-card { justify-self: stretch; }
+}
+@media (max-width: 560px) {
+  .hero-brand { grid-template-columns: 1fr; row-gap: 1rem; }
+  .hero-logo { grid-row: auto; }
+}
