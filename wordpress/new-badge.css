@@ -1,0 +1,30 @@
+/* UJC NEW badge: paste into Appearance > Customize > Additional CSS (or Avada > Options > Custom CSS).
+   Colours match the site: gold #B8902F, navy #102A43. */
+:root { --gold: #B8902F; --ink: #102A43; --sans: inherit; }
+/* ===== NEW badge =====
+   Add class "new-until-YYYY-MM-DD" (shows until that date) or "is-new" (shows until removed). */
+a.is-new::after, h1.is-new::after, h2.is-new::after, h3.is-new::after, h4.is-new::after, p.is-new::after,
+.site-nav li.is-new > a::after, .menu-item.is-new > a::after, .newsletter-item.is-new h3::after, .is-new .wp-block-post-title::after {
+  content: "NEW";
+  display: inline-block;
+  margin-left: 0.45rem;
+  padding: 0.12rem 0.42rem;
+  border-radius: 999px;
+  background: var(--gold);
+  color: #fff;
+  font: 700 0.62rem/1.4 var(--sans);
+  letter-spacing: 0.06em;
+  vertical-align: 0.2em;
+  box-shadow: 0 0 0 3px rgba(184,144,47,0.18);
+}
+.btn.is-new::after { background: #fff; color: var(--ink); box-shadow: none; }
+
+/* Nav links stay on one line; on desktop the NEW badge sits as a small tag on the link's top corner */
+.site-nav > a, .dropdown-toggle { white-space: nowrap; flex-shrink: 0; }
+@media (min-width: 1181px) {
+  .site-nav > a.is-new, .site-nav li.is-new > a { position: relative; }
+  .site-nav > a.is-new::after, .site-nav > li.is-new > a::after {
+    position: absolute; top: -0.95rem; right: -0.9rem; margin: 0;
+    font-size: 0.55rem; padding: 0.08rem 0.36rem;
+  }
+}

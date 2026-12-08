@@ -611,3 +611,163 @@ h2 + .life-list { margin-top: 1.75rem; }
   .team-member { grid-template-columns: 130px 1fr; }
   .team-photo { width: 130px; height: 130px; }
 }
+
+/* =====================================================================
+   DECEMBER 2026 UPDATE
+   ===================================================================== */
+
+.visually-hidden { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+
+/* ===== Header: links centred, the logo now sits on the hero instead ===== */
+.site-nav { gap: 1.35rem; }
+.site-nav a:not(.btn), .dropdown-toggle { font-size: 0.98rem; }
+@media (min-width: 1181px) {
+  .header-inner { justify-content: center; }
+  .site-header .brand { display: none; }
+}
+
+/* Hamburger menu below 1180px now there are more links (same rules as the old 1000px block) */
+@media (max-width: 1180px) {
+  .nav-toggle { display: block; }
+  .site-header { backdrop-filter: none; -webkit-backdrop-filter: none; background: var(--salt); }
+  .site-nav {
+    display: none;
+    position: fixed; top: calc(72px + env(safe-area-inset-top, 0px)); left: 0; right: 0; bottom: 0;
+    flex-direction: column; align-items: stretch; gap: 0;
+    background: var(--salt); padding: 1rem 1.25rem 2rem;
+    overflow-y: auto; overscroll-behavior: contain;
+  }
+  .site-nav.open { display: flex; }
+  body.menu-open { overflow: hidden; }
+  .site-nav a:not(.btn), .dropdown-toggle { padding: 0.9rem 0; font-size: 1.3rem; font-family: var(--serif); border-bottom: 1px solid rgba(16,42,67,0.1); background: none; width: 100%; text-align: left; justify-content: space-between; }
+  .site-nav .btn { margin-top: 1.5rem; text-align: center; padding: 1rem; }
+  .dropdown-menu { position: static; box-shadow: none; border: 0; background: none; padding: 0 0 0 1rem; display: none; opacity: 1; visibility: visible; transform: none; }
+  .nav-dropdown.open .dropdown-menu { display: block; }
+  .dropdown-menu a { padding: 0.8rem 0; font-size: 1.15rem; }
+}
+
+/* ===== Home hero: UJC logo and name on the photo, Shabbat card on the right ===== */
+.hero-brand { animation: hero-in 700ms var(--ease-out) both; }
+.hero-logo {
+  width: clamp(92px, 10vw, 132px); height: auto; margin-bottom: 1.5rem;
+  border-radius: 50%;
+  box-shadow: 0 0 0 4px rgba(255,255,255,0.18), 0 18px 40px rgba(5,20,35,0.45);
+}
+.hero h1.hero-name { font-size: clamp(2.6rem, 5.6vw, 4.5rem); max-width: 11ch; margin-bottom: 0.75rem; text-shadow: 0 2px 24px rgba(5,20,35,0.45); }
+.hero-tagline { font-size: 1.25rem; color: var(--gold-light); }
+.hero .shabbat-card .shabbat-link { display: inline-block; margin-top: 1rem; font-weight: 600; color: var(--gold-light); }
+
+/* Small logo line at the top of each inner page header */
+.page-hero-brand {
+  display: inline-flex; align-items: center; gap: 0.6rem; margin-bottom: 1.25rem;
+  font-family: var(--serif); font-size: 1.05rem; color: var(--gold-light); text-decoration: none;
+}
+.page-hero-brand img { width: 34px; height: 34px; border-radius: 50%; box-shadow: 0 0 0 2px rgba(255,255,255,0.15); }
+.page-hero .info-needed { max-width: 60ch; }
+
+/* ===== NEW badge =====
+   Add class "new-until-YYYY-MM-DD" (shows until that date) or "is-new" (shows until removed). */
+a.is-new::after, h1.is-new::after, h2.is-new::after, h3.is-new::after, h4.is-new::after, p.is-new::after,
+.site-nav li.is-new > a::after, .menu-item.is-new > a::after, .newsletter-item.is-new h3::after, .is-new .wp-block-post-title::after {
+  content: "NEW";
+  display: inline-block;
+  margin-left: 0.45rem;
+  padding: 0.12rem 0.42rem;
+  border-radius: 999px;
+  background: var(--gold);
+  color: #fff;
+  font: 700 0.62rem/1.4 var(--sans);
+  letter-spacing: 0.06em;
+  vertical-align: 0.2em;
+  box-shadow: 0 0 0 3px rgba(184,144,47,0.18);
+}
+.btn.is-new::after { background: #fff; color: var(--ink); box-shadow: none; }
+
+/* ===== Footer: three columns, no gaps ===== */
+.footer-grid { grid-template-columns: 1.3fr 1.5fr 1.2fr; }
+.footer-links-2col { grid-template-columns: 1fr 1fr; column-gap: 1.5rem; }
+.footer-hours { margin-top: 1.25rem; }
+.footer-hours span { display: block; font-size: 0.8rem; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: var(--gold-light); margin-bottom: 0.35rem; }
+@media (max-width: 900px) {
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: 1 / -1; }
+}
+@media (max-width: 480px) {
+  .footer-grid { grid-template-columns: 1fr; }
+}
+
+/* ===== Home newsletter card ===== */
+.newsletter-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; }
+
+/* ===== Donate: just the three payment boxes ===== */
+.donate-only { padding: 4.5rem 0 5.5rem; }
+.donate-grid { align-items: stretch; }
+.donate-option > .btn { margin-top: auto; }
+@media (min-width: 901px) and (max-width: 1100px) { .donate-option { padding: 1.5rem; } }
+
+/* ===== Kevra ===== */
+.split { display: grid; grid-template-columns: 1.2fr 1fr; gap: 3rem; align-items: start; }
+.split-photo, .photo-slot {
+  aspect-ratio: 4 / 3; background: var(--sand); border-radius: var(--radius-lg);
+  display: flex; align-items: center; justify-content: center; padding: 1rem;
+}
+.split-photo .info-needed, .photo-slot .info-needed, .banner-photo .info-needed { margin: 0; text-align: center; }
+.feature-list { display: grid; grid-template-columns: repeat(3, 1fr); gap: 2rem; margin-top: 1.5rem; }
+.feature { border-top: 3px solid var(--gold); padding-top: 1.25rem; }
+
+/* ===== Akiva ===== */
+.banner-photo { padding-top: 3rem; }
+.banner-photo .container {
+  min-height: 280px; background: var(--sand); border-radius: var(--radius-lg);
+  display: flex; align-items: center; justify-content: center; padding: 1.5rem;
+}
+.akiva-times { max-width: 640px; margin-top: 1rem; }
+.photo-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.25rem; margin: 1.5rem 0 1rem; }
+
+/* ===== Newsletter archive ===== */
+.newsletter-feature {
+  display: grid; grid-template-columns: 1fr auto; gap: 1.5rem 2rem; align-items: center;
+  background: var(--ink); color: rgba(255,255,255,0.85);
+  padding: 2rem 2.25rem; border-top: 6px solid var(--gold); border-radius: var(--radius-lg);
+}
+.newsletter-feature time { display: block; color: var(--gold-light); font-weight: 600; margin-bottom: 0.35rem; }
+.newsletter-feature h3 { color: #fff; font-size: clamp(1.6rem, 3vw, 2.2rem); margin: 0; }
+.newsletter-feature .btn-ocean { background: var(--gold); }
+.newsletter-list { list-style: none; border-top: 1px solid rgba(16,42,67,0.15); margin-top: 1.5rem; }
+.newsletter-item {
+  display: grid; grid-template-columns: 170px 1fr auto; gap: 0.5rem 1.5rem; align-items: center;
+  padding: 1.1rem 0; border-bottom: 1px solid rgba(16,42,67,0.15);
+}
+.newsletter-item time { color: var(--muted); font-variant-numeric: tabular-nums; }
+.newsletter-item h3 { margin: 0; font-size: 1.25rem; }
+.newsletter-item .btn { padding: 0.55rem 1.1rem; font-size: 0.95rem; }
+.newsletter-list:empty { display: none; }
+.newsletter-empty.is-hidden { display: none; }
+
+@media (hover: hover) and (pointer: fine) {
+  .newsletter-feature .btn-ocean:hover { background: #fff; color: var(--ink); }
+}
+
+@media (max-width: 900px) {
+  .split, .feature-list { grid-template-columns: 1fr; gap: 2rem; }
+  .photo-row { grid-template-columns: 1fr 1fr; }
+  .hero-brand { text-align: left; }
+}
+@media (max-width: 640px) {
+  .newsletter-item { grid-template-columns: 1fr; }
+  .newsletter-item .btn { justify-self: start; margin-top: 0.4rem; }
+  .newsletter-feature { grid-template-columns: 1fr; padding: 1.75rem; }
+  .newsletter-feature .btn { justify-self: start; }
+  .photo-row { grid-template-columns: 1fr; }
+  .banner-photo .container { min-height: 200px; }
+}
+
+/* Nav links stay on one line; on desktop the NEW badge sits as a small tag on the link's top corner */
+.site-nav > a, .dropdown-toggle { white-space: nowrap; flex-shrink: 0; }
+@media (min-width: 1181px) {
+  .site-nav > a.is-new, .site-nav li.is-new > a { position: relative; }
+  .site-nav > a.is-new::after, .site-nav > li.is-new > a::after {
+    position: absolute; top: -0.95rem; right: -0.9rem; margin: 0;
+    font-size: 0.55rem; padding: 0.08rem 0.36rem;
+  }
+}

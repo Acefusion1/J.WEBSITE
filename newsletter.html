@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Newsletter | Umhlanga Jewish Centre</title>
+  <meta name="description" content="The Umhlanga Jewish Centre newsletter archive: every newsletter as a PDF or online link, newest first.">
+  <meta name="theme-color" content="#F4F7F7">
+
+  <!-- Favicon -->
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+
+  <!-- Link previews (WhatsApp, Facebook, etc.) -->
+  <!-- TODO: change the URLs below if the live domain is different -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Umhlanga Jewish Centre">
+  <meta property="og:title" content="Newsletter | Umhlanga Jewish Centre">
+  <meta property="og:description" content="The Umhlanga Jewish Centre newsletter archive: every newsletter as a PDF or online link, newest first.">
+  <meta property="og:url" content="https://www.umhlangajewishcentre.co.za/newsletter.html">
+  <meta property="og:image" content="https://www.umhlangajewishcentre.co.za/images/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@400;500;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <!-- ===== HEADER (same on every page) ===== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">
+        <img src="images/logo-mark.svg" alt="" class="brand-mark" width="46" height="46">
+        <span class="brand-text">Umhlanga Jewish Centre<small>It's all about community</small></span>
+      </a>
+
+      <button class="nav-toggle" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu">
+        <span class="bar"></span>
+        <span class="bar"></span>
+        <span class="bar"></span>
+      </button>
+
+      <nav id="site-nav" class="site-nav" aria-label="Main">
+        <a href="index.html">Home</a>
+        <a href="about.html">About us</a>
+        <a href="service-times.html" class="new-until-2027-01-08">Service times</a>
+        <div class="nav-dropdown">
+          <button class="dropdown-toggle" aria-expanded="false" aria-controls="lifecycle-menu">Life cycle <span class="caret" aria-hidden="true"></span></button>
+          <ul class="dropdown-menu" id="lifecycle-menu">
+            <li><a href="lifecycle.html">Overview</a></li>
+            <li><a href="bar-mitzvah.html">Bar Mitzvah</a></li>
+            <li><a href="bat-mitzvah.html">Bat Mitzvah</a></li>
+          </ul>
+        </div>
+        <a href="kevra.html" class="new-until-2027-01-08">Kevra</a>
+        <a href="akiva.html" class="new-until-2027-01-08">Akiva</a>
+        <a href="newsletter.html" aria-current="page" class="new-until-2027-01-08 is-active">Newsletter</a>
+        <a href="accommodation.html">Accommodation</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+        <a href="donate.html" class="btn btn-gold btn-small">Donate</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <section class="page-hero">
+      <div class="container">
+        <a href="index.html" class="page-hero-brand"><img src="images/logo-mark.svg" alt="" width="34" height="34">Umhlanga Jewish Centre</a>
+        <h1>Newsletter</h1>
+        <p class="page-hero-lead">Every UJC newsletter in one place, newest first.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>Latest newsletter</h2>
+        <!-- Filled in automatically from the newest newsletter in the list below -->
+        <div class="latest-newsletter" id="latest-newsletter">
+          <div class="info-needed"><strong>Info needed:</strong> [The newest newsletter shows here automatically once you add one to the list below]</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-sand">
+      <div class="container">
+        <h2>All newsletters</h2>
+        <!--
+          HOW TO ADD A NEWSLETTER
+          1. PDF: put the file in the newsletters/ folder, e.g. newsletters/2026-12-11.pdf
+          2. Copy one of the <li> blocks below to the top of the list and change:
+             - datetime="YYYY-MM-DD" and the date text
+             - the title
+             - href: the PDF path, or the full web address for an online newsletter
+             - the button text: "View PDF" for a PDF, "Read online" for a link
+          The list sorts itself newest first, the newest one shows under "Latest newsletter",
+          and anything added in the last 14 days gets a NEW badge automatically.
+
+          PDF example:
+          <li class="newsletter-item">
+            <time datetime="2026-12-11">11 December 2026</time>
+            <h3>Shabbat Vayeshev</h3>
+            <a href="newsletters/2026-12-11.pdf" class="btn btn-ocean" target="_blank" rel="noopener">View PDF</a>
+          </li>
+
+          Online link example:
+          <li class="newsletter-item">
+            <time datetime="2026-12-18">18 December 2026</time>
+            <h3>Chanukah newsletter</h3>
+            <a href="https://example.com/newsletter" class="btn btn-ocean" target="_blank" rel="noopener">Read online</a>
+          </li>
+        -->
+        <ol class="newsletter-list" id="newsletter-list">
+        </ol>
+        <p class="newsletter-empty" id="newsletter-empty"><span class="info-needed"><strong>Info needed:</strong> [No newsletters added yet. Ask Mandy for past newsletters (PDFs or links) and add them here]</span></p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container enquire">
+        <div>
+          <h2>Get it in your inbox</h2>
+          <p class="section-lead">One email a week with Shabbat and Yom Tov times, community news and what's coming up.</p>
+        </div>
+        <div class="enquire-actions">
+          <a href="mailto:shul@umhlangajewishcentre.co.za?subject=Please%20add%20me%20to%20the%20UJC%20newsletter" class="btn btn-gold">Subscribe by email</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== FOOTER (same on every page) ===== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-name">Umhlanga Jewish Centre</p>
+        <p>It's all about community.</p>
+        <address>
+          81 Campbell Drive, Izinga Ridge<br>
+          Blackburn, 4319
+        </address>
+        <p class="footer-hours"><span>Office hours</span>Monday to Thursday, 09:00 to 15:30</p>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Explore</h3>
+        <ul class="footer-links footer-links-2col">
+          <li><a href="about.html">About us</a></li>
+          <li><a href="service-times.html">Service times</a></li>
+          <li><a href="lifecycle.html">Life cycle</a></li>
+          <li><a href="bar-mitzvah.html">Bar Mitzvah</a></li>
+          <li><a href="bat-mitzvah.html">Bat Mitzvah</a></li>
+          <li><a href="kevra.html">Kevra</a></li>
+          <li><a href="akiva.html">Akiva</a></li>
+          <li><a href="newsletter.html">Newsletter</a></li>
+          <li><a href="accommodation.html">Accommodation</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="donate.html">Donate</a></li>
+        </ul>
+      </div>
+
+      <div>
+        <h3 class="footer-heading">Contact</h3>
+        <ul class="footer-links">
+          <li><a href="tel:+27315663227">031 566 3227</a></li>
+          <li><a href="https://wa.me/27712748148" target="_blank" rel="noopener">WhatsApp 071 274 8148</a></li>
+          <li><a href="mailto:shul@umhlangajewishcentre.co.za">shul@umhlangajewishcentre.co.za</a></li>
+          <li><a href="mailto:admin@umhlangajewishcentre.co.za">admin@umhlangajewishcentre.co.za</a></li>
+          <li><a href="https://www.facebook.com/share/1adzsSsa6B/" target="_blank" rel="noopener">Facebook</a></li>
+          <li><a href="contact.html">Contact page</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <!-- TODO: add the NPO / PBO number here once confirmed, e.g. "NPO 000-000" -->
+      <p>&copy; <span id="year">2026</span> Umhlanga Jewish Centre. All rights reserved.</p>
+      <p><a href="#main">Back to top &uarr;</a></p>
+    </div>
+  </footer>
+
+  <!-- ===== WhatsApp bubble (every page): opens a chat with 071 274 8148 ===== -->
+  <a href="https://wa.me/27712748148?text=Hi%20UJC%2C%20I%20have%20a%20question" class="whatsapp-bubble" target="_blank" rel="noopener" aria-label="Chat to us on WhatsApp">
+    <svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.76-.87-2.03-.97-.27-.1-.47-.15-.67.15-.2.3-.77.97-.94 1.17-.17.2-.35.22-.65.07-.3-.15-1.26-.46-2.4-1.48-.89-.79-1.49-1.77-1.66-2.07-.17-.3-.02-.46.13-.61.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.62-.92-2.22-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48 0 1.46 1.07 2.88 1.21 3.08.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.09 1.76-.72 2.01-1.41.25-.7.25-1.29.17-1.41-.07-.13-.27-.2-.57-.35zM12.04 21.5h-.01a9.43 9.43 0 0 1-4.8-1.31l-.35-.21-3.57.94.95-3.48-.22-.36a9.4 9.4 0 0 1-1.44-5.02c0-5.2 4.24-9.44 9.45-9.44 2.52 0 4.89.99 6.67 2.77a9.37 9.37 0 0 1 2.76 6.68c0 5.21-4.24 9.44-9.44 9.44zm8.04-17.48A11.3 11.3 0 0 0 12.04.7C5.77.7.67 5.8.67 12.06c0 2 .52 3.96 1.52 5.68L.57 23.65l6.04-1.58a11.33 11.33 0 0 0 5.43 1.38h.01c6.27 0 11.37-5.1 11.37-11.37 0-3.04-1.18-5.89-3.34-8.04z"/></svg>
+  </a>
+
+  <!-- Sticky call / directions bar, phones only -->
+  <nav class="action-bar" aria-label="Quick actions">
+    <a href="tel:+27315663227" class="action-call">Call the office</a>
+    <a href="https://www.google.com/maps/dir/?api=1&amp;destination=81+Campbell+Dr,+Izinga+Ridge,+Blackburn,+4319" class="action-directions" target="_blank" rel="noopener">Directions</a>
+  </nav>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
