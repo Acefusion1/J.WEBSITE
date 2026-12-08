@@ -872,3 +872,5 @@ a.is-new::after, h1.is-new::after, h2.is-new::after, h3.is-new::after, h4.is-new
 .brand-logo { height: 50px; }
 @media (max-width: 560px) { .page-hero-brand img { height: 56px; } }
 .site-nav .btn-gold[aria-current="page"] { background: var(--ink); color: #fff; }
+/* Gold buttons: white text (client choice) */
+.btn-gold, .action-call, .newsletter-card .btn-ocean, .newsletter-feature .btn-ocean { color: #fff; }
