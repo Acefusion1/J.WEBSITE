@@ -816,3 +816,9 @@ a.is-new::after, h1.is-new::after, h2.is-new::after, h3.is-new::after, h4.is-new
 /* Home hero: the UJC logo (white version, no background) on the photo */
 .hero-brand-logo { display: block; }
 .hero-wordmark { width: clamp(260px, 38vw, 520px); height: auto; filter: drop-shadow(0 2px 12px rgba(5,20,35,0.5)); }
+
+/* Kevra: "if someone has passed away" box */
+.notice { background: #fff; border: 1px solid rgba(16,42,67,0.12); border-left: 6px solid var(--gold); border-radius: var(--radius-lg); padding: 2rem; }
+.notice h2 { font-size: clamp(1.5rem, 2.6vw, 1.9rem); }
+.contact-list span { width: auto; min-width: 80px; margin-right: 0.75rem; }
+.section-ocean .contact-list span { min-width: 150px; }
