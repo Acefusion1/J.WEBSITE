@@ -97,10 +97,23 @@ if (newsletterList) {
     if (link) feature.appendChild(link.cloneNode(true));
     latest.innerHTML = "";
     latest.appendChild(feature);
+
+    // A PDF opens right on the page, so people can read it without downloading
+    if (link && /\.pdf($|\?)/i.test(link.getAttribute("href"))) {
+      var viewer = document.createElement("iframe");
+      viewer.className = "newsletter-embed";
+      viewer.src = link.getAttribute("href");
+      viewer.title = "This week's newsletter";
+      viewer.loading = "lazy";
+      latest.appendChild(viewer);
+    }
+
+    // The newest one is shown above, so the list underneath is just the past issues
+    newest.classList.add("is-latest");
   }
 
   var empty = document.getElementById("newsletter-empty");
-  if (empty && items.length) empty.classList.add("is-hidden");
+  if (empty && items.length > 1) empty.classList.add("is-hidden");
 }
 
 // ===== Footer year =====

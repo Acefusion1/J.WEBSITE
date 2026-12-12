@@ -874,3 +874,8 @@ a.is-new::after, h1.is-new::after, h2.is-new::after, h3.is-new::after, h4.is-new
 .site-nav .btn-gold[aria-current="page"] { background: var(--ink); color: #fff; }
 /* Gold buttons: white text (client choice) */
 .btn-gold, .action-call, .newsletter-card .btn-ocean, .newsletter-feature .btn-ocean { color: #fff; }
+
+/* Newsletter: this week's issue open on the page, past issues underneath */
+.newsletter-embed { display: block; width: 100%; height: min(85vh, 1100px); margin-top: 1.25rem; border: 1px solid rgba(16,42,67,0.15); border-radius: var(--radius-lg); background: #fff; }
+.newsletter-list .is-latest { display: none; }
+@media (max-width: 640px) { .newsletter-embed { height: 70vh; } }
