@@ -879,3 +879,16 @@ a.is-new::after, h1.is-new::after, h2.is-new::after, h3.is-new::after, h4.is-new
 .newsletter-embed { display: block; width: 100%; height: min(85vh, 1100px); margin-top: 1.25rem; border: 1px solid rgba(16,42,67,0.15); border-radius: var(--radius-lg); background: #fff; }
 .newsletter-list .is-latest { display: none; }
 @media (max-width: 640px) { .newsletter-embed { height: 70vh; } }
+
+/* Partner logos (Chevrah Kadisha, Beth Din) on a white card that links to their website */
+.logo-card {
+  display: flex; align-items: center; justify-content: center;
+  background: #fff; border-radius: var(--radius-lg); padding: clamp(1.75rem, 4vw, 3rem);
+  min-height: 240px; box-shadow: 0 10px 30px rgba(16,42,67,0.08);
+  transition: transform 220ms ease, box-shadow 220ms ease;
+}
+.logo-card img { width: 100%; max-width: 420px; max-height: 170px; object-fit: contain; height: auto; }
+@media (hover: hover) and (pointer: fine) {
+  .logo-card:hover { transform: translateY(-3px); box-shadow: 0 16px 36px rgba(16,42,67,0.12); }
+}
+@media (max-width: 900px) { .logo-card { min-height: 180px; } }
