@@ -926,3 +926,43 @@ a.is-new::after, h1.is-new::after, h2.is-new::after, h3.is-new::after, h4.is-new
   .shabbat-chevron { transition: none; }
   .shabbat-toggle[open] .shabbat-body { animation: none; }
 }
+
+/* =====================================================================
+   POLISH PASS (from the "17 design polish tips" video)
+   ===================================================================== */
+
+/* Tip 6: eased fade on the photo overlay, so there's no visible edge where it thins out */
+.hero {
+  background:
+    linear-gradient(100deg,
+      rgba(16,42,67,0.82) 0%, rgba(16,42,67,0.79) 12%, rgba(16,42,67,0.72) 24%,
+      rgba(16,42,67,0.62) 36%, rgba(16,42,67,0.50) 48%, rgba(16,42,67,0.39) 60%,
+      rgba(16,42,67,0.30) 72%, rgba(16,42,67,0.24) 86%, rgba(16,42,67,0.22) 100%),
+    url("../images/shul.jpg") center / cover no-repeat,
+    var(--ink);
+}
+@media (max-width: 900px) {
+  .hero { background: linear-gradient(rgba(16,42,67,0.65), rgba(16,42,67,0.65)), url("../images/shul.jpg") center / cover no-repeat, var(--ink); }
+}
+
+/* Tip 9: the current page in the dropdown is marked by colour only, so the text doesn't shift */
+.dropdown-menu a.is-active { font-weight: inherit; }
+
+/* Tip 13: no tiny text */
+.shabbat-note { font-size: 0.875rem; }
+.footer-heading, .footer-hours span { font-size: 0.85rem; }
+.hero .shabbat-card .shabbat-summary-label { font-size: 0.9rem; }
+
+/* Tip 5: button labels stay on one line */
+.btn { white-space: nowrap; }
+@media (max-width: 360px) { .btn { white-space: normal; } }
+
+/* Logo files are trimmed now, so keep the hero logo the same visual size as before */
+.hero-wordmark { width: clamp(244px, 35.7vw, 488px); }
+
+/* Tip 1: on small phones, contact labels sit above their values (one left edge, no awkward wraps) */
+@media (max-width: 480px) {
+  .contact-list li { display: flex; flex-direction: column; align-items: flex-start; padding: 0.55rem 0; }
+  .contact-list span, .section-ocean .contact-list span, .contact-grid-light .contact-list span { width: auto; min-width: 0; margin: 0 0 0.1rem; font-size: 0.875rem; }
+  .contact-list a { min-height: 0; overflow-wrap: anywhere; }
+}
