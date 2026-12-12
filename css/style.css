@@ -895,3 +895,34 @@ a.is-new::after, h1.is-new::after, h2.is-new::after, h3.is-new::after, h4.is-new
 /* Akiva College logo sits on its own grey-blue background, so the card matches it */
 .logo-card-akiva { padding: 0; overflow: hidden; background: linear-gradient(#53657b, #484e56); aspect-ratio: 534 / 359; min-height: 0; }
 .logo-card-akiva img { width: 100%; height: 100%; max-width: none; max-height: none; object-fit: contain; }
+
+/* ===== Shabbat times: small bar that opens into the full box ===== */
+.hero .shabbat-card.shabbat-toggle { padding: 0; }
+.shabbat-summary {
+  list-style: none; display: flex; align-items: center; gap: 1rem;
+  min-height: 60px; padding: 0.9rem 1.25rem; cursor: pointer;
+  border-radius: inherit; -webkit-tap-highlight-color: transparent;
+}
+.shabbat-summary::-webkit-details-marker { display: none; }
+.shabbat-summary::marker { content: ""; }
+.hero .shabbat-card .shabbat-summary-title { font-family: var(--serif); font-size: 1.35rem; color: #fff; }
+.shabbat-summary-time { margin-left: auto; display: inline-flex; align-items: baseline; gap: 0.45rem; }
+.hero .shabbat-card .shabbat-summary-label { font-size: 0.85rem; color: rgba(255,255,255,0.7); }
+.hero .shabbat-card #candles-mini { font-family: var(--serif); font-size: 1.35rem; font-weight: 500; color: #fff; font-variant-numeric: tabular-nums; }
+.shabbat-chevron {
+  width: 9px; height: 9px; flex: none; margin-left: 0.25rem;
+  border-right: 2px solid var(--gold-light); border-bottom: 2px solid var(--gold-light);
+  transform: translateY(-3px) rotate(45deg); transition: transform 220ms var(--ease-out);
+}
+.shabbat-toggle[open] .shabbat-chevron { transform: translateY(2px) rotate(-135deg); }
+.shabbat-body { padding: 1.25rem 1.5rem 1.5rem; border-top: 1px solid rgba(255,255,255,0.2); }
+.shabbat-toggle[open] .shabbat-body { animation: shabbat-open 260ms var(--ease-out); }
+@keyframes shabbat-open { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
+.hero .shabbat-card.shabbat-toggle { align-self: start; margin-top: 1rem; }
+@media (hover: hover) and (pointer: fine) {
+  .shabbat-summary:hover { background: rgba(255,255,255,0.06); }
+}
+@media (prefers-reduced-motion: reduce) {
+  .shabbat-chevron { transition: none; }
+  .shabbat-toggle[open] .shabbat-body { animation: none; }
+}

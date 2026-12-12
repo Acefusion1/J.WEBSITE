@@ -177,6 +177,8 @@ if (card) {
       }
 
       document.getElementById("candles").textContent = candles ? formatTime(candles.date) : "--:--";
+      var candlesMini = document.getElementById("candles-mini");
+      if (candlesMini && candles) candlesMini.textContent = formatTime(candles.date);
       document.getElementById("havdalah").textContent = havdalah ? formatTime(havdalah.date) : "--:--";
       if (candles) {
         document.getElementById("shabbat-date").textContent = "Friday candle lighting: " + formatDate(candles.date);

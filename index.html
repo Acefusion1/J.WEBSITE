@@ -80,23 +80,30 @@
         </div>
 
         <!-- Live Shabbat card: filled in by js/main.js from Hebcal -->
-        <aside class="shabbat-card is-loading" id="shabbat-card" aria-live="polite">
-          <p class="shabbat-label">This Shabbat in Umhlanga</p>
-          <p class="shabbat-parsha" id="parsha"><span class="skeleton skeleton-title"></span></p>
-          <p class="shabbat-hebdate" id="hebdate" lang="he" dir="rtl"></p>
+        <!-- Shabbat times: a small bar that opens when tapped. The bar already shows candle lighting. -->
+        <details class="shabbat-card shabbat-toggle is-loading" id="shabbat-card">
+          <summary class="shabbat-summary">
+            <span class="shabbat-summary-title">Shabbat times</span>
+            <span class="shabbat-summary-time"><span class="shabbat-summary-label">Candles</span> <strong id="candles-mini">--:--</strong></span>
+            <span class="shabbat-chevron" aria-hidden="true"></span>
+          </summary>
+          <div class="shabbat-body" aria-live="polite">
+            <p class="shabbat-parsha" id="parsha"><span class="skeleton skeleton-title"></span></p>
+            <p class="shabbat-hebdate" id="hebdate" lang="he" dir="rtl"></p>
 
-          <div class="shabbat-row">
-            <span>Candle lighting</span>
-            <strong id="candles"><span class="skeleton skeleton-time"></span></strong>
+            <div class="shabbat-row">
+              <span>Candle lighting</span>
+              <strong id="candles"><span class="skeleton skeleton-time"></span></strong>
+            </div>
+            <div class="shabbat-row">
+              <span>Shabbat ends</span>
+              <strong id="havdalah"><span class="skeleton skeleton-time"></span></strong>
+            </div>
+            <p class="shabbat-date" id="shabbat-date"></p>
+            <p class="shabbat-note">Times for Umhlanga Ridge, from Hebcal.</p>
+            <a href="service-times.html" class="shabbat-link">See all service times</a>
           </div>
-          <div class="shabbat-row">
-            <span>Shabbat ends</span>
-            <strong id="havdalah"><span class="skeleton skeleton-time"></span></strong>
-          </div>
-          <p class="shabbat-date" id="shabbat-date"></p>
-          <p class="shabbat-note">Times for Umhlanga Ridge, from Hebcal.</p>
-          <a href="service-times.html" class="shabbat-link">See all service times</a>
-        </aside>
+        </details>
       </div>
     </section>
 
